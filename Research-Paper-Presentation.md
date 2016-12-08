@@ -24,5 +24,6 @@ Presentations will be evaluated on (1) quality of the summary including your own
 - Lloret, E. & Palomar, M., 2013. Towards automatic tweet generation: A comparative study from the text summarization perspective in the journalism genre. Expert Systems with Applications, 40(16), pp.6624–6630. [Link](http://www.sciencedirect.com/science/article/pii/S0957417413004016)
 - Montal, T. & Reich, Z., 2016. I, Robot. You, Journalist. Who is the Author? Digital Journalism, pp.1–21. [Link](http://www.tandfonline.com/doi/full/10.1080/21670811.2016.1209083)
 - Grimmelmann, J., 2016. There’s No Such Thing as a Computer-Authored Work — And It’s a Good Thing, Too. Columbia Journal of Law and the Arts, (403). [PDF](http://james.grimmelmann.net/files/articles/computer-authored-works.pdf)
+- Linden, C.-G., 2016. Decades of Automation in the Newsroom. Digital Journalism, pp.1–18. [Link](http://www.tandfonline.com/doi/full/10.1080/21670811.2016.1160791)
 
 **Open Dates (sign up here by clicking "edit" in the upper right corner)**  
