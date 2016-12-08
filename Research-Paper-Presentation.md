@@ -21,5 +21,6 @@ Presentations will be evaluated on (1) quality of the summary including your own
 - Aniko Hannak, Drew Margolin, Brian Keegan, Ingmar Weber. Get Back! You Don’t Know Me Like That: The Social Mediation of Fact Checking Interventions in Twitter Conversations. Proc. ICWSM. 2014. [PDF](http://www.brianckeegan.com/papers/ICWSM_2014.pdf)
 - Roja Bandari, Sitaram Asur, Bernardo Huberman. The Pulse of News in Social Media: Forecasting Popularity. Proc. ICWSM. 2012. [PDF](http://www.aaai.org/ocs/index.php/ICWSM/ICWSM12/paper/view/4646/4963)
 - Juhi Kulshrestha, Motahhare Eslami, Johnnatan Messias, Muhammad Bilal Zafar, Saptarshi Ghosh, Krishna Gummadi, Karrie Karahalios. Quantifying Search Bias: Investigating Sources of Bias for Political Searches in Social Media. In Proc. ACM Conference on Computer Supported Cooperative Work & Social Computing (CSCW), Portland, USA, February 2017. [PDF](https://people.mpi-sws.org/~juhi/search-bias-cscw-2017-pre-print.pdf)
+- J. Cheng, C. Danescu-Niculescu-Mizil, J. Leskovec. Antisocial Behavior in Online Discussion Communities. Proc. ICWSM 2015. [PDF](https://files.clr3.com/papers/2015_trolls.pdf)
 
 **Open Dates (sign up here by clicking "edit" in the upper right corner)**  
