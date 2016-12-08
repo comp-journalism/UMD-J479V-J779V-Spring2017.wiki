@@ -19,5 +19,6 @@ Presentations will be evaluated on (1) quality of the summary including your own
 - Lin Weeks. Media Law and Copyright Implications of Automated Journalism. Journal of Intellectual Property and Entertainment Law. 4(1). 2014. [PDF](http://jipel.law.nyu.edu/wp-content/uploads/2015/05/NYU_JIPEL_Vol-4-No-1_3_Weeks_MediaLawAndCopyrightImplicationsOfAutomatedJournalism.pdf)
 - Wiebke Loosen, Julius Reimer, & Fenja Schmidt. When Data Become News. The Future of Journalism Conference. 2015. [PDF](https://www.academia.edu/16029530/When_data_become_news._A_content_analysis_of_data_journalism_pieces)
 - Aniko Hannak, Drew Margolin, Brian Keegan, Ingmar Weber. Get Back! You Don’t Know Me Like That: The Social Mediation of Fact Checking Interventions in Twitter Conversations. Proc. ICWSM. 2014. [PDF](http://www.brianckeegan.com/papers/ICWSM_2014.pdf)
+- Roja Bandari, Sitaram Asur, Bernardo Huberman. The Pulse of News in Social Media: Forecasting Popularity. Proc. ICWSM. 2012. [PDF](http://www.aaai.org/ocs/index.php/ICWSM/ICWSM12/paper/view/4646/4963)
 
 **Open Dates (sign up here by clicking "edit" in the upper right corner)**  
