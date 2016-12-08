@@ -25,5 +25,6 @@ Presentations will be evaluated on (1) quality of the summary including your own
 - Lin Weeks. Media Law and Copyright Implications of Automated Journalism. Journal of Intellectual Property and Entertainment Law. 4(1). 2014. [PDF](http://jipel.law.nyu.edu/wp-content/uploads/2015/05/NYU_JIPEL_Vol-4-No-1_3_Weeks_MediaLawAndCopyrightImplicationsOfAutomatedJournalism.pdf)
 - Linden, C.-G., 2016. Decades of Automation in the Newsroom. Digital Journalism, pp.1–18. [Link](http://www.tandfonline.com/doi/full/10.1080/21670811.2016.1160791)
 - Örnebring, H., 2010. Technology and journalism-as-labour: Historical perspectives. Journalism, 11(1), pp.57–74. [Link](http://jou.sagepub.com/content/11/1/57.abstract)
+- Thurman, N. et al., 2016. Giving Computers a Nose for News. Digital Journalism, 4(7), pp.838–848. [Link](http://www.tandfonline.com/doi/full/10.1080/21670811.2016.1149436)
 
 **Open Dates (sign up here by clicking "edit" in the upper right corner)**  
