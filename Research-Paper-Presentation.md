@@ -14,7 +14,7 @@ Be sure to cover the following points:
 Presentations will be evaluated on (1) quality of the summary including your own insights, critique, or synthesis of the material, (2) clarity of the delivery of the presentation in an engaging way (i.e. not just reading power points slides), (3) making at attempt to interact with and develop a meaningful discussion with the audience. 
 
 **Papers**
-- Arkaitz Zubiaga, Maria Liakata, Rob Procter, Geraldine Wong Sak Hoi, Peter Tolmie. Analysing How People Orient to and Spread Rumours in Social Media by Looking at Conversational Threads. PLoS One 11(3). [PDF](http://journals.plos.org/plosone/article/file?id=10.1371/journal.pone.0150989&type=printable)
+- Arkaitz Zubiaga, Maria Liakata, Rob Procter, Geraldine Wong Sak Hoi, Peter Tolmie. Analysing How People Orient to and Spread Rumours in Social Media by Looking at Conversational Threads. PLoS One 11(3). 2016. [PDF](http://journals.plos.org/plosone/article/file?id=10.1371/journal.pone.0150989&type=printable)
 - David A. Shamma, Lyndon Kennedy, Jia Li, Bart Thomee, Haojian Jin, and Jeff Yuan. 2016. Finding Weather Photos: Community-Supervised Methods for Editorial Curation of Online Sources. In Proceedings of the 19th ACM Conference on Computer-Supported Cooperative Work & Social Computing (CSCW '16). ACM, New York, NY, USA, 86-96. [Link](http://dl.acm.org/citation.cfm?doid=2818048.2819989)
 
 **Open Dates (sign up here by clicking "edit" in the upper right corner)**  
