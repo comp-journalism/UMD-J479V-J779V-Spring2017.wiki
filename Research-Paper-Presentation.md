@@ -22,5 +22,6 @@ Presentations will be evaluated on (1) quality of the summary including your own
 - Örnebring, H., 2010. Technology and journalism-as-labour: Historical perspectives. Journalism, 11(1), pp.57–74. [Link](http://jou.sagepub.com/content/11/1/57.abstract)
 - Juhi Kulshrestha, Motahhare Eslami, Johnnatan Messias, Muhammad Bilal Zafar, Saptarshi Ghosh, Krishna Gummadi, Karrie Karahalios. Quantifying Search Bias: Investigating Sources of Bias for Political Searches in Social Media. In Proc. ACM Conference on Computer Supported Cooperative Work & Social Computing (CSCW), Portland, USA, February 2017. [PDF](https://people.mpi-sws.org/~juhi/search-bias-cscw-2017-pre-print.pdf)
 - J. Cheng, C. Danescu-Niculescu-Mizil, J. Leskovec. Antisocial Behavior in Online Discussion Communities. Proc. ICWSM 2015. [PDF](https://files.clr3.com/papers/2015_trolls.pdf)
+- Lloret, E. & Palomar, M., 2013. Towards automatic tweet generation: A comparative study from the text summarization perspective in the journalism genre. Expert Systems with Applications, 40(16), pp.6624–6630. [Link](http://www.sciencedirect.com/science/article/pii/S0957417413004016)
 
 **Open Dates (sign up here by clicking "edit" in the upper right corner)**  
