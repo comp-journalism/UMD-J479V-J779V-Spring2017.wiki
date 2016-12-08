@@ -28,3 +28,13 @@ Presentations will be evaluated on (1) quality of the summary including your own
 - Thurman, N. et al., 2016. Giving Computers a Nose for News. Digital Journalism, 4(7), pp.838–848. [Link](http://www.tandfonline.com/doi/full/10.1080/21670811.2016.1149436)
 
 **Open Dates (sign up here by clicking "edit" in the upper right corner)**  
+- March 27
+- April 3
+- April 10 (slot 1)
+- April 10 (slot 2)
+- April 17 (slot 1)
+- April 17 (slot 2)
+- April 17 (slot 3)
+- May 1 (slot 1)
+- May 1 (slot 2)
+- May 1 (slot 3)
