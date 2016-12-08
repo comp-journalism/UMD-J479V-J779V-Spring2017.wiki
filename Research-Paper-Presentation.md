@@ -1,7 +1,7 @@
 ##For 779V students only!##
 
 **Instructions.**
-Please sign up to read, present, and lead a discussion on one of the following research papers in class. You should make your selection before the 2nd class meeting (each paper can only be selected by one person). Further below you'll find a list of available dates where you should list your name and the paper you're going to cover on that date. 
+Please sign up to read, present, and lead a discussion on one of the following research papers in class. You should make your selection, and post it before the 2nd class meeting (each paper can only be selected by one person). Further below you'll find a list of available dates where you should list your name and the paper you're going to cover on that date. 
 
 You'll have about 20 minutes. Because the rest of the class won't have read the paper you'll be responsible for summarizing and presenting the main findings of that paper as well as developing a conversation with the class based on findings and interesting questions that emerge. 
 
@@ -15,5 +15,6 @@ Presentations will be evaluated on (1) quality of the summary including your own
 
 **Papers**
 - Arkaitz Zubiaga, Maria Liakata, Rob Procter, Geraldine Wong Sak Hoi, Peter Tolmie. Analysing How People Orient to and Spread Rumours in Social Media by Looking at Conversational Threads. PLoS One 11(3). [PDF](http://journals.plos.org/plosone/article/file?id=10.1371/journal.pone.0150989&type=printable)
+- David A. Shamma, Lyndon Kennedy, Jia Li, Bart Thomee, Haojian Jin, and Jeff Yuan. 2016. Finding Weather Photos: Community-Supervised Methods for Editorial Curation of Online Sources. In Proceedings of the 19th ACM Conference on Computer-Supported Cooperative Work & Social Computing (CSCW '16). ACM, New York, NY, USA, 86-96. [Link](http://dl.acm.org/citation.cfm?doid=2818048.2819989)
 
 **Open Dates (sign up here by clicking "edit" in the upper right corner)**  
