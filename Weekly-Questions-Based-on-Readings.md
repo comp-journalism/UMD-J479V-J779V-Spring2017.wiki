@@ -1,4 +1,4 @@
-Based on the readings each week, post a question for discussion in class. 
+Based on the readings each week, post a question for discussion in class. Try not to overlap with the questions of classmates.  
 
 Feb 6
   - *For instance*: What might be some of the downsides to open-sourcing a piece of data journalism? - N. Diakopoulos
