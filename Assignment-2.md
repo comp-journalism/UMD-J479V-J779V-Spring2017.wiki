@@ -9,7 +9,7 @@ The goal of this assignment is to gain experience using the Jupyter programming 
 **Getting Started**  
 You'll first want to have a solid understanding of the in-class tutorials we've done on loading, manipulating, and visualizing data with Pandas. Additional documentation on Pandas can be found [here](http://pandas.pydata.org/pandas-docs/version/0.17.1/)
 
-You should download the [skeleton notebook]() provided and open it in your your Jupyter environment. The notebook has links to the dataset you'll use, as well as the full data documentation, and the full data dictionary. There are thousands of variables, and you *really* want to go through the full data documentation carefully before getting started with the analysis. You'll need to reference the full data dictionary frequently in order to understand what each of the variables means and how you might parse it. 
+You should download the [skeleton notebook (add link)]() provided and open it in your your Jupyter environment. The notebook has links to the dataset you'll use, as well as the full data documentation, and the full data dictionary. There are thousands of variables, and you *really* want to go through the full data documentation carefully before getting started with the analysis. You'll need to reference the full data dictionary frequently in order to understand what each of the variables means and how you might parse it. 
 
 **Details**
 
