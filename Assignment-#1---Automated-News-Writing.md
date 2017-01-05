@@ -1,0 +1,27 @@
+**Assignment #1 - Automated News Writing**
+
+**Out:** February 13, 2017  
+**Due:** February 27, 2017 (10am, before class begins)  
+
+**Overview**  
+The goal of this assignment is ...
+
+**Getting Started**  
+
+
+**Details**
+In addition to the notebook which you flesh out, you should work on a written report including (1) a description of your writing approach and rationale for your process and content (e.g. what does your story include and why); (2) reflections on the assignment, including for instance challenges, difficulties, and what you might do differently next time; (3) more general reflection on how do you see automation in the news media evolving: what other stories might it be useful for? where is it too limited? do you think it should be adopted by news organizations?
+
+- Think about what derived data or aggregated data from the dataset could enhance the story.
+- Think about how to use synonym sets (synsets) to add variability to your writing. 
+- Think about what other context could be useful to use
+
+
+**Submission**  
+This is an individual assignment and you may NOT work in groups. All work should be your own. If you find and use code snippets online that is fine, but you should clearly note this and include a comment with a url link to the original source. 
+
+You will be evaluated based on the quality of the text generation templates / rules you produce (e.g. complexity, variability in vocabulary or structure, use of derivative or aggregate data, conditional logic, compelling and interesting writing); the quality of your written report (easy to follow, explains assumptions, reasoning, and evidence, thoughtful and plausible reflections), and functionality on new data inputs (e.g. runs and outputs readable stories with no grammatical errors, accurate). 
+
+Your should submit (1) your write-up of less than 600 words (excessively short or long write-ups will be penalized) as a .pdf, and (2) your .ipynb file so that your analysis can be re-run.  
+
+Mail the .pdf (filename of ASGN2_\<your lastname\>.pdf) of your write-up, and the .ipynb (filename of ASGN2_\<your lastname\>.ipynb) to Professor Diakopoulos: nad@umd.edu by the due date. 
