@@ -7,14 +7,15 @@
 The goal of this assignment is to code and write a template that can produce stories automatically to contribute to ongoing coverage of the issue of fatal shootings by police officers in the US. The code and text you write will take data from the Washington Post Fatal Police Shooting database and output a written story describing an overview, specifics of a single row of data, and any additional context. The story should be compellingly written, have variability based on the row of data input, and use conditional logic to alter the story text based on data values. Each row of data should produce a variant of the story (though there will obviously be some commonalities as well). Each story should be at least 250 words long. 
 
 **Getting Started**  
-You'll want to spend some time exploring the dataset. What's interesting or insightful about the dataset as a whole? Those facts / insights should be integrated into your story. 
-- Be sure to create derived or aggregated data from the dataset that can enhance your story.
+You'll want to spend some time exploring the dataset. What's interesting or insightful about the dataset as a whole? Those facts / insights should be integrated into your story, but also don't forget to include the specifics of the particular row of data that is generating the story. In other words your story should include aspects of an overview of the data, as well as specifics about the row of data. 
+
+- Be sure to create at least 2 (and probably many more than that) derived or aggregated data columns from the dataset that can enhance your story (e.g. averages, trends, counts etc).
 - Be sure to use synonym sets (synsets) to add variability to your writing. 
 - Be sure to consider other general context that you find through research to introduce and contextualize the issue. 
 - Be sure to consider the tone and style of your writing. 
 - Be sure that there is some variability in the stories produced for different rows of data (wouldn't it be boring if all the stories were too similar?)
 
-See the skeleton notebook for helpful code snippets that demonstrate the Jinja template engine as well as how to apply filters and conditional logic to your templates. 
+See the [skeleton notebook (to add)]() for helpful code snippets that demonstrate the Jinja template engine as well as how to apply filters and conditional logic to your templates. 
 
 Your code will be tested with new data that you haven't seen before so that there's a realistic assessment of whether it can adapt and be flexible to future data. 
 
