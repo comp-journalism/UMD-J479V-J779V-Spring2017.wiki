@@ -12,6 +12,7 @@ You may want to spend some time exploring the dataset
 - Think about how to use synonym sets (synsets) to add variability to your writing. 
 - Think about what other context could be useful to use
 
+Your code will be tested with new data that you haven't seen before, for a realistic assessment of whether it can adapt and be flexible to future data. 
 
 **Brief Report**  
 In addition to the notebook which you flesh out, you should work on a written report including (1) a description of your writing approach and rationale for your process and content (e.g. what does your story include and why); (2) reflections on the assignment, including for instance challenges, difficulties, and what you might do differently next time; (3) more general reflection on how do you see automation in the news media evolving: what other stories might it be useful for? where is it too limited? do you think it should be adopted by news organizations?
