@@ -4,17 +4,17 @@
 **Due:** February 27, 2017 (10am, before class begins)  
 
 **Overview**  
-The goal of this assignment is ...
+The goal of this assignment is to code and write a template that can produce stories automatically to contribute to ongoing coverage of the issue of fatal shootings by police officers in the US. The code and text you write will take data from the Washington Post Fatal Police Shooting database and output a written story describing an overview, specifics of a single row of data, and any additional context. The story should be compellingly written, have variability based on the row of data input, and use conditional logic to alter the story text based on data values. Each row of data should produce a variant of the story (though there will obviously be some commonalities as well). Each story should be at least 250 words long. 
 
 **Getting Started**  
+You may want to spend some time exploring the dataset 
+- Think about what derived data or aggregated data from the dataset could enhance the story.
+- Think about how to use synonym sets (synsets) to add variability to your writing. 
+- Think about what other context could be useful to use
 
 
 **Details**
 In addition to the notebook which you flesh out, you should work on a written report including (1) a description of your writing approach and rationale for your process and content (e.g. what does your story include and why); (2) reflections on the assignment, including for instance challenges, difficulties, and what you might do differently next time; (3) more general reflection on how do you see automation in the news media evolving: what other stories might it be useful for? where is it too limited? do you think it should be adopted by news organizations?
-
-- Think about what derived data or aggregated data from the dataset could enhance the story.
-- Think about how to use synonym sets (synsets) to add variability to your writing. 
-- Think about what other context could be useful to use
 
 
 **Submission**  
