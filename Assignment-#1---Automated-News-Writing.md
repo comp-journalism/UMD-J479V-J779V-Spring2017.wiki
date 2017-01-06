@@ -12,6 +12,8 @@ You may want to spend some time exploring the dataset
 - Think about how to use synonym sets (synsets) to add variability to your writing. 
 - Think about what other context could be useful to use
 
+See the skeleton notebook for helpful code snippets that demonstrate the Jinja template engine as well as how to apply filters and conditional logic to your templates. 
+
 Your code will be tested with new data that you haven't seen before, for a realistic assessment of whether it can adapt and be flexible to future data. 
 
 **Brief Report**  
