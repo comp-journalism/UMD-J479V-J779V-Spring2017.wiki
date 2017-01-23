@@ -12,7 +12,7 @@ You may be given opportunities to start problem sets in class and to practice "p
 Problem sets will be graded coarsely: check+, check, or check-. A "check+" demonstrates fully functioning code that solves the problems and includes adequate comments in the code. A "check" demonstrates mostly functioning code and includes some comments in the code. A "check-" demonstrates a lack of functioning code to a large extent. The idea is to focus less on the grade and more on the process. 
 
 **Submission**
-For each problem set, name your file according to this template: \<your_last_name\>-PS-\<problem_set_number\>.ipynb (be sure to substitute your name and the number of the problem set. Email this file to Professor Diakopoulos: nad@umd.edu by the due date.  
+For each problem set, name your file according to this template: \<your_last_name\>-PS-\<problem_set_number\>.ipynb (be sure to substitute your name and the number of the problem set). Email this file to Professor Diakopoulos: nad@umd.edu by the due date.  
 
 **Problem Set Schedule**
 - Problem Set 0 [Skeleton](). Out 1/30, DUE 2/6 @ 10am
