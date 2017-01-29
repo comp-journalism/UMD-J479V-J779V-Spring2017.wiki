@@ -3,7 +3,7 @@ The goal of problem sets are to give you hands-on experience writing code and so
 
 There are 5 problem sets in the class (numbered 0 through 4 to remind you that array indexing in python starts with "0"). A new problem set goes out in class each week on Monday. You may or may not have time to begin the problem set in class depending on the class agenda that day. Either way, the problem set is DUE BEFORE class one week after it goes out.  
 
-To get started, download the skeleton file linked below and write your code directly in that file. 
+To get started, download the skeleton file linked below and write your code directly in that file. (Follow the in-class instructions for setting up Anaconda and running Jupyter notebook to work on the file). 
 
 **Collaboration**  
 You may be given opportunities to start problem sets in class and to practice "pair programming", where you work with another person to get started on the problem set. There will also be a weekly "Coding Circle" hosted in the Computational Journalism Lab where the atmosphere will be more collaborative. In these cases you may discuss the problem set, including code, debugging strategies, where to look for documentation, or what the relevant tutorials are. However, you **MUST NOT COPY** each other's code. If you find code snippets from documentation or other social coding sites (e.g. Stack Overflow) online you should add a hyperlink to the origin of that code so it's clear where you're drawing inspiration. 
