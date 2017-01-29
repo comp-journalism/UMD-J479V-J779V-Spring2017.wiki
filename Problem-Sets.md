@@ -1,7 +1,7 @@
 **Overview**  
 The goal of problem sets are to give you hands-on experience writing code and solving coding problems. Specifically you should gain experience (1) debugging (i.e. figuring out and problem solving what may be going wrong with code), (2) adapting and re-using code that you find in the tutorials or online (always with attribution), (3) how to look up and find information and documentation so that you understand the capabilities and limits of code libraries. 
 
-There are 5 problem sets in the class (numbered 0 through 4). A new problem set goes out in class each week on Monday. You may or may not have time to begin the problem set in class. Either way, the problem set is DUE BEFORE class one week after it goes out.  
+There are 5 problem sets in the class (numbered 0 through 4 to remind you that array indexing in python starts with "0"). A new problem set goes out in class each week on Monday. You may or may not have time to begin the problem set in class depending on the class agenda that day. Either way, the problem set is DUE BEFORE class one week after it goes out.  
 
 To get started, download the skeleton file linked below and write your code directly in that file. 
 
