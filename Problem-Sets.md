@@ -15,8 +15,8 @@ Problem sets will be graded coarsely: check+, check, or check-. A "check+" demon
 For each problem set, name your file according to this template: \<your_last_name\>-PS-\<problem_set_number\>.ipynb (be sure to substitute your name and the number of the problem set). Email this file to Professor Diakopoulos: nad@umd.edu by the due date.  
 
 **Problem Set Schedule**  
-- Problem Set 0 [Skeleton](). Out 1/30, DUE 2/6 @ 10am
-- Problem Set 1 [Skeleton](). Out 2/6, DUE 2/13 @ 10am
-- Problem Set 2 [Skeleton](). Out 2/13, DUE 2/20 @ 10am
-- Problem Set 3 [Skeleton](). Out 2/20, DUE 2/27 @ 10am
-- Problem Set 4 [Skeleton](). Out 2/27, DUE 3/6 @ 10am
+- Problem Set 0 [Skeleton](https://github.com/comp-journalism/UMD-J479V-J779V-Spring2017/blob/master/Homework/%3Cyour_last_name%3E-PS-0.ipynb). Out 1/30, DUE 2/6 @ 10am
+- Problem Set 1 [Skeleton]. Out 2/6, DUE 2/13 @ 10am
+- Problem Set 2 [Skeleton]. Out 2/13, DUE 2/20 @ 10am
+- Problem Set 3 [Skeleton]. Out 2/20, DUE 2/27 @ 10am
+- Problem Set 4 [Skeleton]. Out 2/27, DUE 3/6 @ 10am
