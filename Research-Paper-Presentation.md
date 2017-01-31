@@ -30,7 +30,7 @@ Presentations will be evaluated on (1) quality of the summary including your own
 
 **Open Dates (sign up here by clicking "edit" in the upper right corner - you need to be signed into Github)**  
 - March 27
-- April 3
+- April 3  Rebecca Gale: "Get Back! You Don’t Know Me Like That: The Social Mediation of Fact Checking Interventions in Twitter Conversations." Proc. ICWSM. 2014
 - April 10 (slot 1)
 - April 10 (slot 2)
 - April 17 (slot 1)
