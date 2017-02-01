@@ -33,7 +33,7 @@ Presentations will be evaluated on (1) quality of the summary including your own
 - April 3  Rebecca Gale: "Get Back! You Don’t Know Me Like That: The Social Mediation of Fact Checking Interventions in Twitter Conversations." Proc. ICWSM. 2014
 - April 10 (slot 1)
 - April 10 (slot 2)
-- April 17 (slot 1)
+- April 17 (slot 1)  Xinyun Zhang: Antisocial Behavior in Online Discussion Communities
 - April 17 (slot 2)
 - April 17 (slot 3)
 - May 1 (slot 1)
