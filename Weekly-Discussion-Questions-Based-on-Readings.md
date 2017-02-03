@@ -10,6 +10,10 @@ Feb 6
 
 - In Nate Silver's article, he mentions how people like Brian Burke and Peggy Noonan have downplayed the validity of data in certain areas of sports and politics, respectively. Are these kinds of sentiments simply a result of not understanding what the statistics mean, or are there other more legitimate reasons for discrediting them?  -Kyle Morel
 
+- In the article of Computational journalism, it says "investigative reporters also expect plenty of false starts,
+tips that can’t stand up to scrutiny, and stories that rarely hew to the route expected at the outset. In short, they write stories, not studies." So, as a reader, how can I distinguish whether the news or reports are authentic or not since reporters can have false data in order to attract public's attention?
+ -Xinyun Zhang 
+
 Feb 13
 
 Feb 20
