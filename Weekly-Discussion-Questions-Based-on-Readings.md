@@ -14,6 +14,8 @@ Feb 6
 tips that can’t stand up to scrutiny, and stories that rarely hew to the route expected at the outset. In short, they write stories, not studies." So, as a reader, how can I distinguish whether the news or reports are authentic or not since reporters can have false data in order to attract public's attention?
  -Xinyun Zhang 
 
+-Alberto Cairo in his article “Data journalism needs to up its own standards” points out that assuming certain incidents as a proxy variable of actual incidents is misleading as “Using news reports on kidnappings in Nigeria as a proxy variable of actual kidnappings is risky. You cannot assert that there are more kidnappings just because the media is running more stories about them. It might be that you’re seeing more stories simply because news publications are increasingly interested in this beat. “Can this type of misinformation be attributed to selective modern data journalism whereby it deceives its readers? –Sanchari Chowdhuri
+
 Feb 13
 
 Feb 20
