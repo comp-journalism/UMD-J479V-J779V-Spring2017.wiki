@@ -29,7 +29,7 @@ Presentations will be evaluated on (1) quality of the summary including your own
 - Thurman, N. et al., 2016. Giving Computers a Nose for News. Digital Journalism, 4(7), pp.838–848. [Link](http://www.tandfonline.com/doi/full/10.1080/21670811.2016.1149436)
 
 **Open Dates (sign up here by clicking "edit" in the upper right corner - you need to be signed into Github)**  
-- March 27
+- March 27 Sohan Shah: PersaLog: Personalization of News Article Content
 - April 3  Rebecca Gale: "Get Back! You Don’t Know Me Like That: The Social Mediation of Fact Checking Interventions in Twitter Conversations." Proc. ICWSM. 2014
 - April 10 Mayuresh Amdekar: Juhi Kulshrestha, et al. Quantifying Search Bias: Investigating Sources of Bias for Political Searches in Social Media. In Proc. ACM Conference on Computer Supported Cooperative Work & Social Computing (CSCW), Portland, USA, February 2017
 - April 10 (slot 2) Shashank Kava: Analysing How People Orient to and Spread Rumours in Social Media by Looking at Conversational Threads
