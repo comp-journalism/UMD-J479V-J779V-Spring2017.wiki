@@ -16,7 +16,7 @@ tips that can’t stand up to scrutiny, and stories that rarely hew to the route
 
 * Alberto Cairo in his article “Data journalism needs to up its own standards” points out that assuming certain incidents as a proxy variable of actual incidents is misleading as “Using news reports on kidnappings in Nigeria as a proxy variable of actual kidnappings is risky. You cannot assert that there are more kidnappings just because the media is running more stories about them. It might be that you’re seeing more stories simply because news publications are increasingly interested in this beat. “Can this type of misinformation be attributed to selective modern data journalism whereby it deceives its readers? –Sanchari Chowdhuri
 
-  - Philip Guo's article on data science workflow talks about data gathering, cleaning, analyzing and reporting. At times, the data you acquire might have outliers which are erroneously introduced or genuine instances. These outliers can potentially skew your reporting and result in inaccurate decision making. How should a data scientist (or even a data journalist) decide when such outliers are an important piece of information and when they should be discarded? - Sohan Shah
+- Philip Guo's article on data science workflow talks about data gathering, cleaning, analyzing and reporting. At times, the data you acquire might have outliers which are erroneously introduced or genuine instances. These outliers can potentially skew your reporting and result in inaccurate decision making. How should a data scientist (or even a data journalist) decide when such outliers are an important piece of information and when they should be discarded? - Sohan Shah
 
 Feb 13
 
