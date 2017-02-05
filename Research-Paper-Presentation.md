@@ -32,7 +32,7 @@ Presentations will be evaluated on (1) quality of the summary including your own
 - March 27
 - April 3  Rebecca Gale: "Get Back! You Don’t Know Me Like That: The Social Mediation of Fact Checking Interventions in Twitter Conversations." Proc. ICWSM. 2014
 - April 10 Mayuresh Amdekar: Juhi Kulshrestha, et al. Quantifying Search Bias: Investigating Sources of Bias for Political Searches in Social Media. In Proc. ACM Conference on Computer Supported Cooperative Work & Social Computing (CSCW), Portland, USA, February 2017
-- April 10 (slot 2)
+- April 10 (slot 2) Shashank Kava: Analysing How People Orient to and Spread Rumours in Social Media by Looking at Conversational Threads
 - April 17 (slot 1)  Xinyun Zhang: Antisocial Behavior in Online Discussion Communities
 - April 17 (slot 2)  Sanchari Chowdhuri :Towards automatic tweet generation: A comparative study from the text summarization perspective in the journalism genre.
 - April 17 (slot 3) 
