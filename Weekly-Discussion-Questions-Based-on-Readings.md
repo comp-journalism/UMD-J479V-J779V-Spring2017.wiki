@@ -24,7 +24,7 @@ tips that can’t stand up to scrutiny, and stories that rarely hew to the route
 
 - In Cairo's article about data journalism, he points out the problems associated with using proxy variables. His example is that you cannot assume that more kidnappings are happening in Nigeria simply because there are more news stories about kidnappings in Nigeria. Are there times when using proxy variables would be okay? What if you were graphing the change in news coverage of certain topics/beats?
 
--From the article by Alberto Cairo he states that data journalism may already be in a crisis because FiveThirtyEight and Vox underdelivered. We as journalists already have some mistrust with the public, so to be mistrusted by other journalists as well is an issue that will hinder data journalism. If we want to be trustworthy and do in depth analyses, how do we know how much research is enough? When do we know that we've used every source and gotten every fact about a topic?
+*From the article by Alberto Cairo he states that data journalism may already be in a crisis because FiveThirtyEight and Vox underdelivered. We as journalists already have some mistrust with the public, so to be mistrusted by other journalists as well is an issue that will hinder data journalism. If we want to be trustworthy and do in depth analyses, how do we know how much research is enough? When do we know that we've used every source and gotten every fact about a topic?
 -Arielle Dupiton
 
 Feb 13
