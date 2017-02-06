@@ -20,6 +20,8 @@ tips that can’t stand up to scrutiny, and stories that rarely hew to the route
 
 - Nate Silver in his article “What the Fox Knows” mentions that “the problem is not the failure to cite quantitative evidence. It’s doing so in a way that can be anecdotal and ad-hoc, rather than rigorous and empirical, and failing to ask the right questions of the data.” So as a data journalist when do you know that the question you have chosen for analysis is not the right question? The author also mentions generalization as a fundamental concern of science that is achieved by repeated experiments. How do we conduct repeated experiments to verify our hypotheses for a case like ‘Presidential Elections’ that happens once in 4 years? - Shashank Kava
 
+- In "Clarifying Journalism's Quantitative Turn", Mark Coddington provides a typology that defines "data journalism", "computational journalism", and "computer assisted reporting". In real life news operations, how does this typology play out in terms of staffing? That is, in a given newsroom are there separate "data journalists" and "computational journalists"? How traditionally have journalists trained in "computer assisted reporting" branded themselves?
+
 Feb 13
 
 Feb 20
