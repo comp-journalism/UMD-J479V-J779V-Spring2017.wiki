@@ -18,6 +18,8 @@ tips that can’t stand up to scrutiny, and stories that rarely hew to the route
 
 - Philip Guo's article on data science workflow talks about data gathering, cleaning, analyzing and reporting. At times, the data you acquire might have outliers which are erroneously introduced or genuine instances. These outliers can potentially skew your reporting and result in inaccurate decision making. How should a data scientist (or even a data journalist) decide when such outliers are an important piece of information and when they should be discarded? - Sohan Shah
 
+- Nate Silver in his article “What the Fox Knows” mentions that “the problem is not the failure to cite quantitative evidence. It’s doing so in a way that can be anecdotal and ad-hoc, rather than rigorous and empirical, and failing to ask the right questions of the data.” So as a data journalist when do you know that the question you have chosen for analysis is not the right question? The author also mentions generalization as a fundamental concern of science that is achieved by repeated experiments. How do we conduct repeated experiments to verify our hypotheses for a case like ‘Presidential Elections’ that happens once in 4 years? - Shashank Kava
+
 Feb 13
 
 Feb 20
