@@ -22,6 +22,8 @@ tips that can’t stand up to scrutiny, and stories that rarely hew to the route
 
 - In "Clarifying Journalism's Quantitative Turn", Mark Coddington provides a typology that defines "data journalism", "computational journalism", and "computer assisted reporting". In real life news operations, how does this typology play out in terms of staffing? That is, in a given newsroom are there separate "data journalists" and "computational journalists"? How traditionally have journalists trained in "computer assisted reporting" branded themselves?
 
+- In Cairo's article about data journalism, he points out the problems associated with using proxy variables. His example is that you cannot assume that more kidnappings are happening in Nigeria simply because there are more news stories about kidnappings in Nigeria. Are there times when using proxy variables would be okay? What if you were graphing the change in news coverage of certain topics/beats?
+
 Feb 13
 
 Feb 20
