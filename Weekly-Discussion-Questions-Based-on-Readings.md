@@ -30,6 +30,8 @@ tips that can’t stand up to scrutiny, and stories that rarely hew to the route
 
 Feb 13
 
+-Celeste Lecompte's article about automation in the newsroom discusses the need to pre-assign blocks of text and check for sentence flow in order to adhere to AP style and ensure proper journalistic writing overall. With this in mind, how advanced can journalists realistically expect these data-driven stories to be in the near future? And is it worth it to focus so much attention on these algorithms when they still require human editing to ensure they are written properly?      -Kyle Morel  
+
 Feb 20
 
 Feb 27
