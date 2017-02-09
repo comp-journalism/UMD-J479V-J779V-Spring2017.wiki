@@ -34,6 +34,8 @@ Feb 13
 
 The article you co-authored with Tetyana Lokot observed news bot patterns and came to conclusions about these bots solely, from observation. These limitations are further discussed in the reading. However, why do you think the design decisions are important in understanding the news bots? To my understanding, what is observed can help you to gather all the information you may need about the methods of the news bot creators. -Monique Robinson
 
+The "dead squirrel" example Mark Zuckerberg speaks of in Celeste LeCompte's piece, "Automation in the Newsroom" highlights the divide between what editors deem important and what readers may find relevant. It's worth considering that more people are entering news sites through social media engines, such as a Facebook referral, rather than through the homepage of a website (i.e. www.nytimes.com). When print was the dominant form of media, editors could indicate importance through headlines, the size and location of the stories they wanted to prioritize. What does it mean for a news editor who wants to indicate importance when they no longer have a print medium, or even a homepage, to showcase what they believe to be the leading news? --Rebecca Gale
+
 Feb 20
 
 Feb 27
