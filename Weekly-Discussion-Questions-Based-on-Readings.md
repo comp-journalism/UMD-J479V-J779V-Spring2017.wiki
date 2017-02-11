@@ -36,6 +36,8 @@ The article you co-authored with Tetyana Lokot observed news bot patterns and ca
 
 The "dead squirrel" example Mark Zuckerberg speaks of in Celeste LeCompte's piece, "Automation in the Newsroom" highlights the divide between what editors deem important and what readers may find relevant. It's worth considering that more people are entering news sites through social media engines, such as a Facebook referral, rather than through the homepage of a website (i.e. www.nytimes.com). When print was the dominant form of media, editors could indicate importance through headlines, the size and location of the stories they wanted to prioritize. What does it mean for a news editor who wants to indicate importance when they no longer have a print medium, or even a homepage, to showcase what they believe to be the leading news? --Rebecca Gale
 
+In the guide to “Automated Journalism” by Andreas Graefe mentions that with the upcoming advancement in Natural Language processing and automated journalism, large number of news articles on similar lines are being generated. Since automated journalism is aimed at providing high customization and personalized news feed based on user location and previous user preferences. Does this pose a threat to users in terms of imparting biased and partial information and thereby influencing their opinions with a given set of factual data and representing only the partial picture through selective news feed? How can automated journalism address this issue of selective and opiated news reporting?-Sanchari Chowdhuri 
+
 Feb 20
 
 Feb 27
