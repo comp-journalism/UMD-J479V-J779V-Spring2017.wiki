@@ -37,7 +37,7 @@ Feb 13
 
   - In the guide to “Automated Journalism” by Andreas Graefe mentions that with the upcoming advancement in Natural Language processing and automated journalism, large number of news articles on similar lines are being generated. Since automated journalism is aimed at providing high customization and personalized news feed based on user location and previous user preferences. Does this pose a threat to users in terms of imparting biased and partial information and thereby influencing their opinions with a given set of factual data and representing only the partial picture through selective news feed? How can automated journalism address this issue of selective and opiated news reporting?-Sanchari Chowdhuri 
 
-- In the "Guide to Automated Journalism", Graefe describes two outlooks on algorithmic writing; man vs machine, and machine liberates man. While both views hold value, does the man mv machine model have potential to grow? That is, can we realistically foresee automated journalism taking the jobs of more journalists or has the system reached its peak in the newsroom? - Amanda Smith
+- In the "Guide to Automated Journalism", Graefe describes two outlooks on algorithmic writing; man vs machine, and machine liberates man. While both views hold value, does the man vs machine model have potential to grow? That is, can we realistically foresee automated journalism taking the jobs of more journalists or has the system reached its peak in the newsroom? - Amanda Smith
 
 Feb 20
 
