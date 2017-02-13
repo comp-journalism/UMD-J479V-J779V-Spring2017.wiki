@@ -39,6 +39,8 @@ Feb 13
 
 - In the "Guide to Automated Journalism", Graefe describes two outlooks on algorithmic writing; man vs machine, and machine liberates man. While both views hold value, does the man vs machine model have potential to grow? That is, can we realistically foresee automated journalism taking the jobs of more journalists or has the system reached its peak in the newsroom? How much further can it go? - Amanda Smith
 
+- In the article 'Domain Specific Newsbots', the authors describe how bots were used to generate news during the 2016 US Presidential elections and also the 2016 Olympics. I think the primary advantage of a bot over a human journalist is the ability to provide two-way real-time communication to the consumer. Are there other merits of bots that give them an edge over human journalists? -- Sohan Shah
+
 Feb 20
 
 Feb 27
