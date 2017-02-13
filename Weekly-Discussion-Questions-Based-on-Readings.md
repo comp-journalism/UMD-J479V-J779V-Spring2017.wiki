@@ -41,8 +41,8 @@ Feb 13
 
 - In the article 'Domain Specific Newsbots', the authors describe how bots were used to generate news during the 2016 US Presidential elections and also the 2016 Olympics. I think the primary advantage of a bot over a human journalist is the ability to provide two-way real-time communication to the consumer. Are there other merits of bots that give them an edge over human journalists? -- Sohan Shah
 
--In the article 'Domain Specific Newsbots', the author discusses the need for a general purpose bot. By attempting to develop a bot for all platforms instead of making it domain specific, would the quality of the product be compromised?  Also, if a general purpose bot is to be developed, the question then becomes which platform to develop for ﬁrst? 
---Shashank Kava
+  - In the article 'Domain Specific Newsbots', the author discusses the need for a general purpose bot. By attempting to develop a bot for all platforms instead of making it domain specific, would the quality of the product be compromised?  Also, if a general purpose bot is to be developed, the question then becomes which platform to develop for ﬁrst? 
+- Shashank Kava
 
 Feb 20
 
