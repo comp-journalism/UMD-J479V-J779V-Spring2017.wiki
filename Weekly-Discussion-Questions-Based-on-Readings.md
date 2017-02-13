@@ -43,6 +43,8 @@ Feb 13
 
 - In the article 'Domain Specific Newsbots', the author discusses the need for a general purpose bot. By attempting to develop a bot for all platforms instead of making it domain specific, would the quality of the product be compromised?  Also, if a general purpose bot is to be developed, the question then becomes which platform to develop for ﬁrst? - Shashank Kava
 
+- In your News Bots piece about automating news and information, there is always some skepticism when it comes to technology that tries to mimic the actions of humans. Yes a robot can do extensive research at lightning speeds but they lack some of the qualities that make us humane, for example emotions. How can we ensure that these bots will preserve the elements of newsworthiness, specifically impact? How or will they be able to connect with their audience to know what appeals to each person on a personal, emotional level? -Arielle Dupiton
+
 Feb 20
 
 Feb 27
