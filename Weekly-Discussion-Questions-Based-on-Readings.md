@@ -46,7 +46,7 @@ Feb 13
 - In your News Bots piece about automating news and information, there is always some skepticism when it comes to technology that tries to mimic the actions of humans. Yes a robot can do extensive research at lightning speeds but they lack some of the qualities that make us humane, for example emotions. How can we ensure that these bots will preserve the elements of newsworthiness, specifically impact? How or will they be able to connect with their audience to know what appeals to each person on a personal, emotional level? -Arielle Dupiton
 
 Feb 20
-
+-In the article discussing 'social listening tools', the article mentions numerous tools that can sift through social media platforms to find potential news stories prior to their "fame." For example, the Dataminr scans tweets to access the tweets that could be the "next big story." However, in reading this article about this varying tools, I was interested in the statistics and findings of failed experiences with these tools wherein, a tool accessed information from a tweet or Facebook post that was false information. What degree do these algorithms take in sorting the fact from the fake? In some circumstances, it can be very difficult to distinguish the two. 
 Feb 27
 
 March 6
