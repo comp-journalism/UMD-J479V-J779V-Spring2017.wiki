@@ -49,6 +49,8 @@ Feb 20
 
 -In the article discussing 'social listening tools', the article mentions numerous tools that can sift through social media platforms to find potential news stories prior to their "fame." For example, the Dataminr scans tweets to access the tweets that could be the "next big story." However, in reading this article about this varying tools, I was interested in the statistics and findings of failed experiences with these tools wherein, a tool accessed information from a tweet or Facebook post that was false information. What degree do these algorithms take in sorting the fact from the fake? In some circumstances, it can be very difficult to distinguish the two. -Monique Robinson
 
+Another question on the Columbia Journalism Review's, "The New Importance of Social Listening Tools." According to the article, tools like Dataminr and News Whip have changed the role of editor. Instead of using editorial judgment to decide what people will pay attention to, the social listening tools render the editor as someone who will sort through what items "capture interest" to decide what is quality news. I wonder how this evolution of the news editor will be affected by newsrooms making additional cuts and preferring to invest in "clickable" stories over long-form (and time-intensive) journalism. Do news organizations feel an obligation to report on items that are more newsworthy (such as government) rather than click-worthy (such as kittens in a bathtub)? The social listening tools seem to prefer the latter. And furthermore, will editors be able to keep up with their new job descriptions? --Rebecca Gale
+
 Feb 27
 
 March 6
