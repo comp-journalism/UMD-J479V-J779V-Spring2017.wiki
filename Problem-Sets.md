@@ -18,5 +18,5 @@ For each problem set, name your file according to this template: \<your_last_nam
 - Problem Set 0 [Skeleton](https://github.com/comp-journalism/UMD-J479V-J779V-Spring2017/blob/master/Homework/%3Cyour_last_name%3E-PS-0.ipynb). Out 1/30, DUE 2/6 @ 10am
 - Problem Set 1 [Skeleton](https://github.com/comp-journalism/UMD-J479V-J779V-Spring2017/blob/master/Homework/your_last_name-PS-1.ipynb). Out 2/6, DUE 2/13 @ 10am
 - Problem Set 2 [Skeleton](https://github.com/comp-journalism/UMD-J479V-J779V-Spring2017/blob/master/Homework/your_last_name-PS-2.ipynb). Out 2/13, DUE 2/20 @ 10am
-- Problem Set 3 [Skeleton]. Out 2/20, DUE 2/27 @ 10am
+- Problem Set 3 [Skeleton](https://github.com/comp-journalism/UMD-J479V-J779V-Spring2017/blob/master/Homework/your_last_name-PS-3.ipynb). Out 2/20, DUE 2/27 @ 10am
 - Problem Set 4 [Skeleton]. Out 2/27, DUE 3/6 @ 10am
