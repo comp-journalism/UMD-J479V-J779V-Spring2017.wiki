@@ -53,6 +53,8 @@ Another question on the Columbia Journalism Review's, "The New Importance of Soc
 
 In Alexis Sobel Fitts' article, she discusses social listening tools and their ability to break news stories so quickly; however, in finding sources for the story, she mentions how some of the journalists she contacted requested anonymity due to "fearing retribution from their readers." What effect, if any, will readers' skepticism of this type of news-gathering technology have on its potential growth? In other words, if the average news consumer doubts the accuracy of social listening tools in obtaining information for stories, can it ever be more widely used and accepted in the future?  --Kyle Morel
 
+As mentioned in the article Finding the news lead in the data haystack: Automated local data journalism using crime data says “So in a way, social listening tools have simply shifted the role of the editor, from someone trying to figure out what will capture people’s attention to someone sorting through what we know will capture interest to finding what’s actually quality news. Those same editors also have to be diligent in rooting out misinformation and hyperbole.” Where in the news editors needs to exercise their prudence in order to determine articles and news worth reporting. However since quality of such news rely heavily on the raw data does this mean there are chances that these algorithms will only show news articles due to some trends going viral or false rumors rather than the actual news?-Sanchari Chowdhuri
+
 Feb 27
 
 March 6
