@@ -55,6 +55,8 @@ In Alexis Sobel Fitts' article, she discusses social listening tools and their a
 
 As mentioned in the article Finding the news lead in the data haystack: Automated local data journalism using crime data says “So in a way, social listening tools have simply shifted the role of the editor, from someone trying to figure out what will capture people’s attention to someone sorting through what we know will capture interest to finding what’s actually quality news. Those same editors also have to be diligent in rooting out misinformation and hyperbole.” Where in the news editors needs to exercise their prudence in order to determine articles and news worth reporting. However since quality of such news rely heavily on the raw data does this mean there are chances that these algorithms will only show news articles due to some trends going viral or false rumors rather than the actual news?-Sanchari Chowdhuri
 
+Stray's article "The age of the cyborg" discusses how computational journalism can only go so far, and can not fully replace some of the work done by live journalists but instead helps make their job easier. What kind of problems can arise when journalists are also using computers to help create the story and run algorithms to find data? To what level should journalists be expected to fact check a computer system, and how responsible can they be if the algorithm contains an error? - Amanda Smith
+
 Feb 27
 
 March 6
