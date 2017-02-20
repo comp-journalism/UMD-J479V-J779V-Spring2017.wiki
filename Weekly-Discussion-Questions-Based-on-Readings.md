@@ -59,6 +59,8 @@ Stray's article "The age of the cyborg" discusses how computational journalism c
 
 The article "Finding the news lead in the data haystack" talks about automatically providing journalists with news leads from publicly available datasets. To improve the quality and accuracy of news leads provided, will machine learning be an effective solution? This will require the editor to provide feedback and report whether the news lead was sent to local newsrooms or not. Such feedback collected over time can be used as a training dataset for better predictive modelling. - Sohan Shah
 
+How does the algorithmic process used by the tools described in "The new importance of ‘social listening’ tools" determine newsworthiness? How is this similar/different than traditional editorial determinations of newsworthiness? Also, what type of shortcomings could be consequences of the fact that the tool is biased towards working in English, even solely in the US (apart from the international example they use)- Elliot Frank
+
 Feb 27
 
 March 6
