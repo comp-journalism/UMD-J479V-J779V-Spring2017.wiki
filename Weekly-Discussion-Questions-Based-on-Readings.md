@@ -57,7 +57,7 @@ As mentioned in the article Finding the news lead in the data haystack: Automate
 
 Stray's article "The age of the cyborg" discusses how computational journalism can only go so far, and can not fully replace some of the work done by live journalists but instead helps make their job easier. What kind of problems can arise when journalists are also using computers to help create the story and run algorithms to find data? To what level should journalists be expected to fact check a computer system, and how responsible can they be if the algorithm contains an error? - Amanda Smith
 
-The article "Finding the news lead in the data haystack" talks about automatically providing journalists with news leads from publicly available datasets. To improve the quality and accuracy of news leads provided, will machine learning be an effective solution? This will require the editor to provide feedback and report whether the news lead was sent to local newsrooms or not. Such feedback collected over time can be used as a training dataset for better predictive modelling.
+The article "Finding the news lead in the data haystack" talks about automatically providing journalists with news leads from publicly available datasets. To improve the quality and accuracy of news leads provided, will machine learning be an effective solution? This will require the editor to provide feedback and report whether the news lead was sent to local newsrooms or not. Such feedback collected over time can be used as a training dataset for better predictive modelling. - Sohan Shah
 
 Feb 27
 
