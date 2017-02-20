@@ -61,6 +61,8 @@ The article "Finding the news lead in the data haystack" talks about automatical
 
 How does the algorithmic process used by the tools described in "The new importance of ‘social listening’ tools" determine newsworthiness? How is this similar/different than traditional editorial determinations of newsworthiness? Also, what type of shortcomings could be consequences of the fact that the tool is biased towards working in English, even solely in the US (apart from the international example they use)- Elliot Frank
 
+In the paper ‘Finding the news lead in the data haystack: Automated local data journalism using crime data’, the author mentions about automating analysis and monitoring large dataset at a local level to obtain potential stories and news leads. Is it worth spending all the resources on journalists as well as these automated tools and techniques to obtain such news leads for events that are relevant for a short span of time? -Shashank Kava
+
 Feb 27
 
 March 6
