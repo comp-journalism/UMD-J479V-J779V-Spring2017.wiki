@@ -66,6 +66,9 @@ In Stray's article, it seems that "Izzy" is great for finding breaking news at a
 In the paper ‘Finding the news lead in the data haystack: Automated local data journalism using crime data’, the author mentions about automating analysis and monitoring large dataset at a local level to obtain potential stories and news leads. Is it worth spending all the resources on journalists as well as these automated tools and techniques to obtain such news leads for events that are relevant for a short span of time? -Shashank Kava
 
 Feb 27
+-The RevEx article mentions that the journalistic intent of this device and other devices similar to this is to help "capture user feedback and emotions more holistically, rather than just looking at stars and ratings”. However, do systematic programs and sifting tools like this truly grasp the humanistic aspect this tool suggests journalists are intending to get? -Monique Robinson
+
+
 
 March 6
 
