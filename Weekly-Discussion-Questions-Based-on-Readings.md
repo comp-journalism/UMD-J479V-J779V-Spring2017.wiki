@@ -68,6 +68,7 @@ In the paper ‘Finding the news lead in the data haystack: Automated local data
 Feb 27
 -The RevEx article mentions that the journalistic intent of this device and other devices similar to this is to help "capture user feedback and emotions more holistically, rather than just looking at stars and ratings”. However, do systematic programs and sifting tools like this truly grasp the humanistic aspect this tool suggests journalists are intending to get? -Monique Robinson
 
+-The Propublica article mentions how Yelp users tend to give either 5 stars or 1 star in their reviews of restaurants and health care professionals. Is the service effective if most of the responses are so extreme? Is there a better way to measure user feedback?
 
 
 March 6
