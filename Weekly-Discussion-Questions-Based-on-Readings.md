@@ -70,6 +70,8 @@ Feb 27
 
 -The Propublica article mentions how Yelp users tend to give either 5 stars or 1 star in their reviews of restaurants and health care professionals. Is the service effective if most of the responses are so extreme? Is there a better way to measure user feedback?   -Kyle Morel
 
+-As mentioned in the article RevEx: Visual Investigative Journalism with A Million Healthcare Reviews “We noticed that frequencies can be misleading when the base rate changes dramatically between the categories of a facet. For instance, an item may have 90% of negative reviews on a total of 5 reviews only, whereas another item may have 70% of negative reviews on 1000 reviews. “Does this mean that effectivity of these software is limited by statistical limitation as it might be difficult to project a sentiment probability based on frequency? Will the misleading factor of frequency diminish with high sample  ?- Sanchari Chowdhuri
+
 
 March 6
 
