@@ -74,6 +74,7 @@ Feb 27
 
 --The ProPubicla piece has an interesting note: the negative Yelp reviews of health care providers complained of long wait times and a chilly bedside manner, rather than treatment or expertise. Yelp democratizes the reviewing process, allowing anyone to be a critic and to have a platform to broadcast their views. But what does this mean for fields like health care, where expertise and decision making are the crucial pieces, that reviewers focus on the experience? Interesting it's the feelings of dignity and respect that are the sticking points, and what does this mean for an office that focuses on the customer service aspect over expertise? --Rebecca Gale
 
+The ProPublica article touches on the fact that even computers and data cannot account for human opinion or error. In this case of reviews, what are some ways an algorithm could help solve potential human errors in review so that businesses are not unjustly slammed, or is that not possible? - Amanda Smith
 
 March 6
 
