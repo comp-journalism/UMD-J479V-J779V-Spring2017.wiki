@@ -83,7 +83,8 @@ The ProPublica article touches on the fact that even computers and data cannot a
 - The journal paper was authored by NYU Engineering professors along with ProPublica journalists. The corresponding ProPublica article was co-produced with NPR's "Shots" Blog, and was born out of access to Yelp's reviews of healthcare providers. Does big data work necessitate/facilitate this type of collaboration, or has this always been a part of journalism? Is the RevEx tool designed so that a team can be working within the same corpus of documents?
 
 March 6
-In the “Facebook is eating the world” article, the writer suggests one of the best ways to combat ad-blockage is to force subscriptions and membership but what are some effective ways publishers can brand their platform so that users feel an affinity to purchase a subscription? -Monique Robinson
+
+-In the “Facebook is eating the world” article, the writer suggests one of the best ways to combat ad-blockage is to force subscriptions and membership but what are some effective ways publishers can brand their platform so that users feel an affinity to purchase a subscription? -Monique Robinson
 
 March 13
 
