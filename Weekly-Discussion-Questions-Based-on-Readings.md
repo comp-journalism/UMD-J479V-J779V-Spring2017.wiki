@@ -78,6 +78,8 @@ The ProPublica article touches on the fact that even computers and data cannot a
 
 - The article on RevEx reads, "The best way to use these tools is to identify people and services that could be interviewed to gain more detailed information for a particular story". If it is up to the journalist to pursue a story based on the analysis results, could that choice of story be biased? A story backed with statistical results can also mislead an audience, especially when all the facts are not presented before them. - Sohan Shah
 
+- The ProPublica article includes a chart which points out that for healthcare reviews on Yelp, 18% of the people gave a one-star rating and 65% of the people gave a five-star rating. Are these ratings by patients only based on factors like long wait times and difficulty of securing an appointment instead of the quality of treatment and diagnostic accuracy? Such generic rating system might be misleading for patients seeking medical attention. - Shashank Kava
+
 March 6
 
 March 13
