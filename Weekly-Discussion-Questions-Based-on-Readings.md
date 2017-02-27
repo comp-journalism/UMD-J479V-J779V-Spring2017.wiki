@@ -80,6 +80,8 @@ The ProPublica article touches on the fact that even computers and data cannot a
 
 - The ProPublica article includes a chart which points out that for healthcare reviews on Yelp, 18% of the people gave a one-star rating and 65% of the people gave a five-star rating. Are these ratings by patients only based on factors like long wait times and difficulty of securing an appointment instead of the quality of treatment and diagnostic accuracy? Such generic rating system might be misleading for patients seeking medical attention. - Shashank Kava
 
+- The journal paper was authored by NYU Engineering professors along with ProPublica journalists. The corresponding ProPublica article was co-produced with NPR's "Shots" Blog, and was born out of access to Yelp's reviews of healthcare providers. Does big data work necessitate/facilitate this type of collaboration, or has this always been a part of journalism? Is the RevEx tool designed so that a team can be working within the same corpus of documents?
+
 March 6
 
 March 13
