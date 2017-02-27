@@ -76,6 +76,8 @@ Feb 27
 
 The ProPublica article touches on the fact that even computers and data cannot account for human opinion or error. In this case of reviews, what are some ways an algorithm could help solve potential human errors in review so that businesses are not unjustly slammed, or is that not possible? - Amanda Smith
 
+- The article on RevEx reads, "The best way to use these tools is to identify people and services that could be interviewed to gain more detailed information for a particular story". If it is up to the journalist to pursue a story based on the analysis results, could that choice of story be biased? A story backed with statistical results can also mislead an audience, especially when all the facts are not presented before them.
+
 March 6
 
 March 13
