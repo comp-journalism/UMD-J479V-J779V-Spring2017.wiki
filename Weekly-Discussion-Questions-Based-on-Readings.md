@@ -86,6 +86,8 @@ March 6
 
 -In the “Facebook is eating the world” article, the writer suggests one of the best ways to combat ad-blockage is to force subscriptions and membership but what are some effective ways publishers can brand their platform so that users feel an affinity to purchase a subscription? -Monique Robinson
 
+-Sifry's article talks about Facebook's role in possibly influencing voter turnout in elections by controlling the amount of political content it shows users. Should Facebook be analyzed in this way as a legitimate outlet for providing news? Or is it still primarily a social media site that should not be as focused and judged as much on political coverage it shows?                -Kyle Morel
+
 March 13
 
 March 27
