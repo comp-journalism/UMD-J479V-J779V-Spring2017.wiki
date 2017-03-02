@@ -88,6 +88,8 @@ March 6
 
 -Sifry's article talks about Facebook's role in possibly influencing voter turnout in elections by controlling the amount of political content it shows users. Should Facebook be analyzed in this way as a legitimate outlet for providing news? Or is it still primarily a social media site that should not be as focused and judged as much on political coverage it shows?                -Kyle Morel
 
+-Sifry's Mother Jones piece is such a piece of insightful reporting but it misses a big question: when (and not "if") will Facebook sell it's voter manipulation options to the highest bidder? The 2016 election proved that traditional campaign tactics aren't sufficient to win, so perhaps a digital algorithm, accompanied by an juicy ad buy, is the inevitable next step? (p.s. see the recent news of Snapchat and Everytown/Gun Safety) --Rebecca Gale 
+
 March 13
 
 March 27
