@@ -90,6 +90,8 @@ March 6
 
 -Sifry's Mother Jones piece is such a piece of insightful reporting but it misses a big question: when (and not "if") will Facebook sell it's voter manipulation options to the highest bidder? The 2016 election proved that traditional campaign tactics aren't sufficient to win, so perhaps a digital algorithm, accompanied by an juicy ad buy, is the inevitable next step? (p.s. see the recent news of Snapchat and Everytown/Gun Safety) --Rebecca Gale 
 
+-As mentioned in the article “Bias in algorithmic filtering and personalization” and also in reality, not every Facebook friend is our actual friend and we segregate such acquaintances of ours in specific groups and share information accordingly. However in name of personalization, when the same Facebook data is being utilized by other applications they fail to understand the dynamics of the information and end up utilizing such information in an unwanted negative way like the Spotify case. What are the other negative effects of personalization and customization?   Sanchari Chowdhuri
+
 March 13
 
 March 27
