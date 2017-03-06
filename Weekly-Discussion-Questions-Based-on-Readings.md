@@ -92,6 +92,8 @@ March 6
 
 -As mentioned in the article “Bias in algorithmic filtering and personalization” and also in reality, not every Facebook friend is our actual friend and we segregate such acquaintances of ours in specific groups and share information accordingly. However in name of personalization, when the same Facebook data is being utilized by other applications they fail to understand the dynamics of the information and end up utilizing such information in an unwanted negative way like the Spotify case. What are the other negative effects of personalization and customization?   Sanchari Chowdhuri
 
+- I thought the "Building the Next New York Times Recommendation Engine" to be very interesting because it brings the audience into the decisions that are being made in the NYT Engineering department. The article uses graphs and explanation to break their process down, but for an audience who is not familiar with any machine learning or computer programming, my guess is that it would go over their heads. How responsible should a media/ social media company be to inform their readers/users of what editorial decisions are being made on an algorithmic level? An intuitive level? Obviously most companies will not publish explanations of proprietary algorithms, but even if they did, what percent of users would understand the implications? What percent would care?
+
 March 13
 
 March 27
