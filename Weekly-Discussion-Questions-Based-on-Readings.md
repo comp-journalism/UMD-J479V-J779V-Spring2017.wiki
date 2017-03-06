@@ -94,6 +94,8 @@ March 6
 
 - I thought the "Building the Next New York Times Recommendation Engine" to be very interesting because it brings the audience into the decisions that are being made in the NYT Engineering department. The article uses graphs and explanation to break their process down, but for an audience who is not familiar with any machine learning or computer programming, my guess is that it would go over their heads. How responsible should a media/ social media company be to inform their readers/users of what editorial decisions are being made on an algorithmic level? An intuitive level? Obviously most companies will not publish explanations of proprietary algorithms, but even if they did, what percent of users would understand the implications? What percent would care?
 
+- Sifry's article is even more relevant today after the 2016 election and the controversy surrounding Facebook's role in factually incorrect news and potential bias. The intersection between social media and journalism continues to grow and at the individual level is more easily monitored when it comes to fact-checks and biased reporting. However, can people really hold non-news corporations accountable to meet those same journalistic standards? If yes, how can that be done? - Amanda Smith
+
 March 13
 
 March 27
