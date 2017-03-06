@@ -96,6 +96,8 @@ March 6
 
 - Sifry's article is even more relevant today after the 2016 election and the controversy surrounding Facebook's role in factually incorrect news and potential bias. The intersection between social media and journalism continues to grow and at the individual level is more easily monitored when it comes to fact-checks and biased reporting. However, can people really hold non-news corporations accountable to meet those same journalistic standards? If yes, how can that be done? - Amanda Smith
 
+- Micah L. Sifry's article highlights how Facebook conducts research experiments by manipulating users' newsfeed and also showing different views to different users. Is it important for a journalist to track such research when Facebook makes it public? Can the results of the research help a journalist or a news room with news dissemination? - Sohan Shah
+
 March 13
 
 March 27
