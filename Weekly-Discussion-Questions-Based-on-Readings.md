@@ -106,7 +106,7 @@ March 6
 
 - In the article "Building the Next New York Times Recommendation Engine", the author mentions a concept of using the simple average and the offset average for article recommendations. Can the concept be applied for recommending articles to individuals who read comparatively lesser number of articles and from varied domains? - Shashank Kava
 
--In the article about Facebook and voting, it reminds me of the movie Focus when they put an idea in someones head far in advance, without them knowing what they were seeing. Facebook did the same in planning years in advance to see who votes in order to determine the voter outcome of an election years later. How can this be used to gather other kinds of data, and how long do they need to collect data before having a good number of responses?
+-In the article about Facebook and voting, it reminds me of the movie Focus when they put an idea in someones head far in advance, without them knowing what they were seeing. Facebook did the same in planning years in advance to see who votes in order to determine the voter outcome of an election years later. How can this be used to gather other kinds of data, and how long do they need to collect data before having a good number of responses? Arielle
 
 March 13
 
