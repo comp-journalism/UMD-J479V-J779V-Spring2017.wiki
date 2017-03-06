@@ -98,6 +98,8 @@ March 6
 
 - Micah L. Sifry's article highlights how Facebook conducts research experiments by manipulating users' newsfeed and also showing different views to different users. Is it important for a journalist to track such research when Facebook makes it public? Can the results of the research help a journalist or a news room with news dissemination? - Sohan Shah
 
+- In the article "Building the Next New York Times Recommendation Engine", the author mentions a concept of using the simple average and the offset average for article recommendations. Can the concept be applied for recommending articles to individuals who read comparatively lesser number of articles and from varied domains? - Shashank Kava
+
 March 13
 
 March 27
