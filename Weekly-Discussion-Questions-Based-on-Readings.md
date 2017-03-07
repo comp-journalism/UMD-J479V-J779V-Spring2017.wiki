@@ -110,6 +110,8 @@ March 6
 
 March 13
 
+-I found the "Machine Bias: There's Software Used Across the Country to predict future criminals.And it's biased against blacks" article to be quite interesting. The most intriguing aspect was the high uncertainty of these varying machine produced risk scores and the decision of courts to integrate the results in their judgement aside from the fact. Why would a judge choose to consider the output of an algorithm that has proven to be biased in real cases? I know varying users have argued that they are not solely depending on this information but rather using the information as an informed guide; however, there decision making is mind-boggling to me. I don't understand the rationale of essentially "listening to a voice" of a system that has generated ways to always put blacks at a disadvantage. -Monique Robinson
+
 March 27
 
 April 3 
