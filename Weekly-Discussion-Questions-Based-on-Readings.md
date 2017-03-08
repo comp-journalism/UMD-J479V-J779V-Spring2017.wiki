@@ -112,6 +112,8 @@ March 13
 
 -I found the "Machine Bias: There's Software Used Across the Country to predict future criminals.And it's biased against blacks" article to be quite interesting. The most intriguing aspect was the high uncertainty of these varying machine produced risk scores and the decision of courts to integrate the results in their judgement, aside from the fact. Why would a judge choose to consider the output of an algorithm that has proven to be biased in cases? I know varying users have argued that they are not solely depending on this information but rather using the information as an informed guide; however, their decision-making is mind-boggling to me. I don't understand the rationale of essentially "listening to a voice" of a system that has generated ways to always put blacks at a disadvantage. -Monique Robinson
 
+- One of the major benefits of online shopping is that it theoretically levels the playing field in shopping, and geography no longer becomes a factor. The information your computer stores on you can be used for informative purposes in journalism, and targeting purposes in advertising, but did it go too far when applied to sales? If so, what is the line for using that information to tailor the internet experience? - Amanda Smith
+
 March 27
 
 April 3 
