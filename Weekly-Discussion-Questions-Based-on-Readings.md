@@ -114,6 +114,8 @@ March 13
 
 - One of the major benefits of online shopping is that it theoretically levels the playing field in shopping, and geography no longer becomes a factor. The information your computer stores on you can be used for informative purposes in journalism, and targeting purposes in advertising, but did it go too far when applied to sales? If so, what is the line for using that information to tailor the internet experience? - Amanda Smith
 
+--I was so impressed with the Machine Bias readings and the ability to weave data sets into a compelling narrative. It was intriguing to me that this was published by ProPublica. Ostensibly, this was a weeks or months long research project, and one of the authors is listed as data scientist. Is this the future of journalism, where journalism is written collaboratively by organizations that do not rely on advertising revenue for funding? --Rebecca Gale
+
 March 27
 
 April 3 
