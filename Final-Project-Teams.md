@@ -1,4 +1,4 @@
-Please contact your team mates to get started! Emails can be gleaned from any of the class mails the instructor has sent previously. 
+Please contact your teammates to get started! 
 
 - Team 1: Elliot Frank, Rebecca Gale, Xinyun Zhang
 - Team 2: Jack Chavez, Sanchari Chowdhuri, Amanda Smith
