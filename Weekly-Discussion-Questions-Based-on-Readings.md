@@ -116,6 +116,8 @@ March 13
 
 --I was so impressed with the Machine Bias readings and the ability to weave data sets into a compelling narrative. It was intriguing to me that this was published by ProPublica. Ostensibly, this was a weeks or months long research project, and one of the authors is listed as data scientist. Is this the future of journalism, where journalism is written collaboratively by organizations that do not rely on advertising revenue for funding? --Rebecca Gale
 
+-ProPublica article: Putting aside the race issues with the Northpointe algorithm, is it logical to predict a likelihood of future criminal activity by strictly using computers, since criminal activity can vary from shoplifting to far more serious acts?      -Kyle Morel
+
 March 27
 
 April 3 
