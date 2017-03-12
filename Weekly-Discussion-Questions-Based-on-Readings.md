@@ -118,6 +118,8 @@ March 13
 
 -ProPublica article: Putting aside the race issues with the Northpointe algorithm, is it logical to predict a likelihood of future criminal activity by strictly using computers, since criminal activity can vary from shoplifting to far more serious acts?      -Kyle Morel
 
+-As mentioned in the pro publica article “How We Analyzed the COMPAS Recidivism Algorithm” the COMPAS algorithm tends to be racially discriminating in its inference .Usually for a criminal to start redoing crimes a lot of parameters need to be taken into consideration like if the perpetrator was himself/herself a victim of such violence in past, to what degree did the assailant feel traumatized, socioeconomic factors etc. I am really interested to know how did the algorithm quantify factors like degree of impact of a violent incident on the perpetrator in past? If a person’s race was not mentioned did the algorithm give similar inference of the criminal’s probability to restart his crime activities? –Sanchari Chowdhuri
+
 March 27
 
 April 3 
