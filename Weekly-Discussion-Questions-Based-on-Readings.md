@@ -120,6 +120,8 @@ March 13
 
 -As mentioned in the pro publica article “How We Analyzed the COMPAS Recidivism Algorithm” the COMPAS algorithm tends to be racially discriminating in its inference .Usually for a criminal to start redoing crimes a lot of parameters need to be taken into consideration like if the perpetrator was himself/herself a victim of such violence in past, to what degree did the assailant feel traumatized, socioeconomic factors etc. I am really interested to know how did the algorithm quantify factors like degree of impact of a violent incident on the perpetrator in past? If a person’s race was not mentioned did the algorithm give similar inference of the criminal’s probability to restart his crime activities? –Sanchari Chowdhuri
 
+- “How We Analyzed the COMPAS Recidivism Algorithm” had me asking the same question I find myself asking often throughout this course and its readings: do the pitfalls of automated reporting outweight the ease of data analysis? Is the data analysis a crutch and a substitute for old-fashioned on-the-street reporting? To me, journalism is ultimately about people: human impact, human interest. The bias in crime data seems like a pretty clear example about how treating people like data points misses half the story.
+
 March 27
 
 April 3 
