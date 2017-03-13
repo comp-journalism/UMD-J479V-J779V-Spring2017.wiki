@@ -123,6 +123,9 @@ March 13
 - “How We Analyzed the COMPAS Recidivism Algorithm” had me asking the same question I find myself asking often throughout this course and its readings: do the pitfalls of automated reporting outweight the ease of data analysis? Is the data analysis a crutch and a substitute for old-fashioned on-the-street reporting? To me, journalism is ultimately about people: human impact, human interest. The bias in crime data seems like a pretty clear example about how treating people like data points misses half the story.
 
 I wonder if the change in data collection method will change the result of the study. I feel data should be collected by an agency and analyzed by other as well as completely removing the parameter of race as crime is independent of the race. Also, will the results change after working on a test data first and then the actual data? --Mayuresh Amdekar
+
+- After reading the article "Websites Vary Prices, Deals Based on Users' Information", one question I kept wondering about is, how is offering different prices to different people legal? Also, the scenario mentioned in the article regarding differences in flight ticket prices is not the right analogy as the flight ticket prices for two individuals sitting in different geographic locations is never different. The flight ticket prices changes only with time and not any other factors. According to me the prices for a product should not vary based on the distance to a rival's store from the center of a ZIP Code and use of such personal information to modify parameters likes price should be illegal. –Shashank Kava
+
 March 27
 
 April 3 
