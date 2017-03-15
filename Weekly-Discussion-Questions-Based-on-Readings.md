@@ -130,6 +130,8 @@ March 27
 
 -After reading the "Peer Reviewing Our Data Stories" article, I questioned the articles mention of applying the peer-review method to sensitive stories. I was a little confused on the articles suggestion on dealing with this: " prepare a methodology piece that anticipates and addresses possible critiques but does not mention specific results." Related to this concern, I would like to know if peer-review has had a history of completely shaping the conversation of a data-story in sensitive topics? I think in discussing sensitive topics their is a high potential for opinion to be integrated and over-power the fact. - Monique Robinson
 
+-Professor Diakopoulos and Koliska's article discusses the need for transparency in computational journalism used for news purposes. Because many readers are not familiar with this field of study, how do data journalists find a balance between providing readers with information and not including so much excessive material that it becomes confusing to the average person?
+
 April 3 
 
 April 10
