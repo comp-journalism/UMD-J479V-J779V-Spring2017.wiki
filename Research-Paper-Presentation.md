@@ -1,4 +1,4 @@
-##For 779V students only!##
+## For 779V students only! ##
 
 **Instructions.**
 Please sign up to read, present, and lead a discussion on one of the following research papers in class. You should make your selection, and post it before the 2nd class meeting (each paper can only be selected by one person). Further below you'll find a list of available dates where you should list your name and the paper you're going to cover on that date. 
