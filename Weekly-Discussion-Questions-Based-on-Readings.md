@@ -132,6 +132,8 @@ March 27
 
 -Professor Diakopoulos and Koliska's article discusses the need for transparency in computational journalism used for news purposes. Because many readers are not familiar with this field of study, how do data journalists find a balance between providing readers with information and not including so much excessive material that it becomes confusing to the average person?   -Kyle Morel
 
+The Diakopoulos and Koliska article has a great soundbite: "transparency is the new objectivity," which sounds well and good but it's comparing apples to oranges, especially when it comes to political bias in reporting. A self-identified left-leaning or right-leaning publication will choose very different topics to cover, the bias begins with the initial question, "is this a story?" rather than "how do we cover it and what angle to take?" Transparency does little to change what is covered, and the initial bias is what will drive additional news coverage and conversations. Also, very impressed that the study collected 50 in-demand news media and academics for a day-long focus group without compensation...must have been a compelling invitation. --Rebecca Gale
+
 April 3 
 
 April 10
