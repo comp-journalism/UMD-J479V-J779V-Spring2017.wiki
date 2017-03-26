@@ -134,6 +134,9 @@ March 27
 
 The Diakopoulos and Koliska article has a great soundbite: "transparency is the new objectivity," which sounds well and good but it's comparing apples to oranges, especially when it comes to political bias in reporting. A self-identified left-leaning or right-leaning publication will choose very different topics to cover, the bias begins with the initial question, "is this a story?" rather than "how do we cover it and what angle to take?" Transparency does little to change what is covered, and the initial bias is what will drive additional news coverage and conversations. Also, very impressed that the study collected 50 in-demand news media and academics for a day-long focus group without compensation...must have been a compelling invitation. --Rebecca Gale
 
+
+As mentioned in the article Algorithmic Transparency in the News Media, results of Individual studies examining role of information disclosure and explanation of specific algorithms in recommendation systems, personalization and ranking enhances acceptance of recommendations and improve a user’s impression of recommendation quality, but also diminish the user experience, as Users are no longer attracted to the algorithm driving portals which understands their needs and recommends to them. Also many of these algorithms function so flawlessly because they capture data of user behavior in a state wherein users provide data about themselves without having to think how the same data is being used to manipulate recommendation to suit their tastes. However if the user is made aware how each of their data is effecting themselves with algorithm disclosure, Users might alter their data while providing thereby undermining the entire UI experience and recommendation systems. – Sanchari Chowdhuri
+
 April 3 
 
 April 10
