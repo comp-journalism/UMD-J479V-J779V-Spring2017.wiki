@@ -137,6 +137,9 @@ The Diakopoulos and Koliska article has a great soundbite: "transparency is the 
 
 As mentioned in the article Algorithmic Transparency in the News Media, results of Individual studies examining role of information disclosure and explanation of specific algorithms in recommendation systems, personalization and ranking enhances acceptance of recommendations and improve a user’s impression of recommendation quality, but also diminish the user experience, as Users are no longer attracted to the algorithm driving portals which understands their needs and recommends to them. Also many of these algorithms function so flawlessly because they capture data of user behavior in a state wherein users provide data about themselves without having to think how the same data is being used to manipulate recommendation to suit their tastes. However if the user is made aware how each of their data is effecting themselves with algorithm disclosure, Users might alter their data while providing thereby undermining the entire UI experience and recommendation systems. – Sanchari Chowdhuri
 
+The article about peer reviewing data stories talks a lot about transparency in your data and methods, both before and after publication. Should that same standard be applied outside of data journalism? Is it realistic to expect journalists to share their process and notes for regular stories, and if not, why should they for data stories? - Amanda Smith
+
+
 April 3 
 
 April 10
