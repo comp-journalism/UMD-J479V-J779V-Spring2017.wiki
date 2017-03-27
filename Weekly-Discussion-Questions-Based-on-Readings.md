@@ -147,6 +147,9 @@ After reading the article "Peer Reviewing Our Data Stories" I believe, the peer 
 The article 'Peer Reviewing Our Data Stories' talks about the open-sourcing of data analysis and also compares transparency in data journalism to academic research. I don't believe posting data and methods along with the story will be widely accepted by journalists. Competition is cut throat and it seems far-fetched to expect someone to share intellectual information, especially when their source of revenue depends on it. Data Scientists at Facebook are not obligated to share every finding of theirs publicly, why should there be a different set of "best-practices" or "ethics" drafted for journalists? - Sohan Shah
 
 "Peer Reviewing our Data Stories" proposes that data journalism pieces should be held to a seemingly higher standard of review and editing. While I wholeheartedly support transparency in journalism, and would love to see more of it in the stories I read (both data and non-data stories), I wonder how common this is - does the average reader really want to know the nitty gritty back-end work that went into the story? Do too many details bore or confuse readers?
+
+For "Peer Reviewing our Data Stories", I have a question for peer chosen for peer reviewing. Why data generators will always ask people with some extend of expertise to review data stories for them? I can understand that people know these techniques might have a wider overview about those stories and might be more eligible to edit and give some useful suggestions. But the most basic use of news story should be focused on the mass public, right? Why not ask normal people, just like some readers to review data stories, to see if they think they understand completely or if there's something ambiguous?  ---Xinyun Zhang
+
  
 April 3 
 
