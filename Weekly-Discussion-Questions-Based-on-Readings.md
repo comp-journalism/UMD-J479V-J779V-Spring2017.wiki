@@ -142,6 +142,8 @@ The article about peer reviewing data stories talks a lot about transparency in 
 After reading the article "Peer Reviewing Our Data Stories" I believe, the peer review should be expanded to broader horizons by inducting the domain experts into it. Quite a few times, domain experts like in sociology, political science can offer better perspective into data generated as we as data scientists tend to get bogged down with numbers. I wonder what measures can be implemented to achieve this. -- Mayuresh Amdekar
 
 The article 'Peer Reviewing Our Data Stories' talks about the open-sourcing of data analysis and also compares transparency in data journalism to academic research. I don't believe posting data and methods along with the story will be widely accepted by journalists. Competition is cut throat and it seems far-fetched to expect someone to share intellectual information, especially when their source of revenue depends on it. Data Scientists at Facebook are not obligated to share every finding of theirs publicly, why should there be a different set of "best-practices" or "ethics" drafted for journalists? - Sohan Shah
+
+"Peer Reviewing our Data Stories" proposes that data journalism pieces should be held to a seemingly higher standard of review and editing. While I wholeheartedly support transparency in journalism, and would love to see more of it in the stories I read (both data and non-data stories), I wonder how common this is - does the average reader really want to know the nitty gritty back-end work that went into the story? Do too many details bore or confuse readers?
  
 April 3 
 
