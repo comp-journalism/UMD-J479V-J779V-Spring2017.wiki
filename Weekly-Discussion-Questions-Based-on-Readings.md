@@ -163,4 +163,7 @@ For "Peer Reviewing our Data Stories", I have a question for peer chosen for pee
  
 April 3 
 
+-Monique Robinson: In the "Computational Journlaism and the Emergence of News Platforms" article, you discuss the strategies that will optimize the success of news industry. I think Buzzfeed does a great job of integrating these tools . However, I believe that more traditional media may have more challenges integrating each of these strategies because it will take away the value of news. How do you think traditional news outlets like NYT or Washington Post can apply the strategy described as a cultural shift of the "you" publish mindset, for example? 
+
+
 April 10
