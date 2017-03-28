@@ -70,6 +70,8 @@ In Stray's article, it seems that "Izzy" is great for finding breaking news at a
 
 In the paper ‘Finding the news lead in the data haystack: Automated local data journalism using crime data’, the author mentions about automating analysis and monitoring large dataset at a local level to obtain potential stories and news leads. Is it worth spending all the resources on journalists as well as these automated tools and techniques to obtain such news leads for events that are relevant for a short span of time? -Shashank Kava
 
+In the article "The Age of the Cyborg", it mentions that "Automated systems can report a figure, but they can’t yet say what it means" and "Reuters’s newest technology goes deeper, but with human help". In this way, what's the point of having those automated systems widely set up for journalism as it still needs people to review and change grammar mistakes and their narrative ways. I thought the main reason that people want to implement automated systems is that they want to save time and energy, producing more articles without much work. I can understand that people want to implement the system but why it needs to be broadly spread? --Xinyun Zhang
+
 Feb 27  
   - The RevEx article mentions that the journalistic intent of this device and other devices similar to this is to help "capture user feedback and emotions more holistically, rather than just looking at stars and ratings”. However, do systematic programs and sifting tools like this truly grasp the humanistic aspect this tool suggests journalists are intending to get? -Monique Robinson
 
@@ -88,6 +90,8 @@ The ProPublica article touches on the fact that even computers and data cannot a
 - The article on ProPublica highlights the dangers of presenting information in a news story without a thorough explanation and critique of its value. What is the lay person's opinion of a doctor's performance worth? Can we really aggregate information like Yelp reviews, where the sources and their knowledge of what they are reviewing are unverifiable, and present it to an audience as being worth something? - Helen Lyons 
 
 - The journal paper was authored by NYU Engineering professors along with ProPublica journalists. The corresponding ProPublica article was co-produced with NPR's "Shots" Blog, and was born out of access to Yelp's reviews of healthcare providers. Does big data work necessitate/facilitate this type of collaboration, or has this always been a part of journalism? Is the RevEx tool designed so that a team can be working within the same corpus of documents?
+
+--In "Visual Investigative Journalism with A Million Healthcare Reviews. Symposium on Computation + Journalism.", it says they use RevEx to explore and analyze millions of healthcare reviews obtained form Yelp. Is it really fair to rate healthcare data like restaurant rating data? I mean, those two data are so different. One is focused on human bodies while one is mostly for entertainment. Is that really practical to do that? --Xinyun Zhang
 
 March 6
 
@@ -111,6 +115,9 @@ March 6
 
 -In the article about Facebook and voting, it reminds me of the movie Focus when they put an idea in someones head far in advance, without them knowing what they were seeing. Facebook did the same in planning years in advance to see who votes in order to determine the voter outcome of an election years later. How can this be used to gather other kinds of data, and how long do they need to collect data before having a good number of responses? Arielle
 
+--In the article "Facebook Wants You to Vote on Tuesday. Here's How It Messed With Your Feed in 2012. ", it says that Facebook will promote voting by adding the profile button of "I'm voting" or "I'm a voter". I completely understand how it will promote people to vote by giving them social impact. However, can they manipulate people's voting choice as well? If so, by how? Will they just show what their friends vote? What if one day Facebook want to help one president candidate, will it really manipulate us? Won't that be too scary? --Xinyun Zhang
+
+
 March 13
 
 -I found the "Machine Bias: There's Software Used Across the Country to predict future criminals.And it's biased against blacks" article to be quite interesting. The most intriguing aspect was the high uncertainty of these varying machine produced risk scores and the decision of courts to integrate the results in their judgement, aside from the fact. Why would a judge choose to consider the output of an algorithm that has proven to be biased in cases? I know varying users have argued that they are not solely depending on this information but rather using the information as an informed guide; however, their decision-making is mind-boggling to me. I don't understand the rationale of essentially "listening to a voice" of a system that has generated ways to always put blacks at a disadvantage. -Monique Robinson
@@ -128,6 +135,9 @@ March 13
 I wonder if the change in data collection method will change the result of the study. I feel data should be collected by an agency and analyzed by other as well as completely removing the parameter of race as crime is independent of the race. Also, will the results change after working on a test data first and then the actual data? --Mayuresh Amdekar
 
 - After reading the article "Websites Vary Prices, Deals Based on Users' Information", one question I kept wondering about is, how is offering different prices to different people legal? Also, the scenario mentioned in the article regarding differences in flight ticket prices is not the right analogy as the flight ticket prices for two individuals sitting in different geographic locations is never different. The flight ticket prices changes only with time and not any other factors. According to me the prices for a product should not vary based on the distance to a rival's store from the center of a ZIP Code and use of such personal information to modify parameters likes price should be illegal. –Shashank Kava
+
+-- I'm reading the machine bias and I'm pretty surprised that the U.S. has the machine to rate for future criminals. I know it might be very useful to prevent bad issues from happening, but won't it be a little bit inhumane? Like, some people are judged by machines and they are even given some scores about their criminal potentials. Some people might commit crime due to a certain thing and reason and they might not do that again, will it be a little unfair to those people?  --Xinyun Zhang
+
 
 March 27
 
