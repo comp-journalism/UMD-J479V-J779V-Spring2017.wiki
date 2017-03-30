@@ -165,5 +165,7 @@ April 3
 
 -Monique Robinson: In the "Computational Journlaism and the Emergence of News Platforms" article, you discuss the strategies that will optimize the success of news industry. I think Buzzfeed does a great job of integrating these tools . However, I believe that more traditional media may have more challenges integrating each of these strategies because it will take away the value of news. How do you think traditional news outlets like NYT or Washington Post can apply the strategy described as a cultural shift of the "you" publish mindset, for example? 
 
+-Rebecca Gale: In the "Cultivating the Landscape of Innovation in Computational Journalism" article you discuss the effective brainstorming session in which students and media professionals came up with ideas. There seemed to be no shortage of innovative ways to deliver the news, but the discussion seemed geared toward a wide audience. How could news organizations effectively come up with innovative ways to deliver the news to their core audience, and how much more time can be spent for organizations to better understand who their core audience is? Rather than aiming for a "million clicks" how much more effective might it be to understand the target and effectively deliver?
+
 
 April 10
