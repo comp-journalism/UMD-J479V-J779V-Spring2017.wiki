@@ -167,5 +167,7 @@ April 3
 
 -Rebecca Gale: In the "Cultivating the Landscape of Innovation in Computational Journalism" article you discuss the effective brainstorming session in which students and media professionals came up with ideas. There seemed to be no shortage of innovative ways to deliver the news, but the discussion seemed geared toward a wide audience. How could news organizations effectively come up with innovative ways to deliver the news to their core audience, and how much more time can be spent for organizations to better understand who their core audience is? Rather than aiming for a "million clicks" how much more effective might it be to understand the target and effectively deliver?
 
+-Kyle Morel: The article "Computational Journalism and the Emergence of News Platforms" references a Norwegian study that found computational journalism to often be more time-consuming and costly, contrary to what its proponents claim. With this in mind, what is the appropriate time for a relatively new media company to spend resources on this department? Should building a foundation in computational journalism be prioritized over simply building an audience first?
+
 
 April 10
