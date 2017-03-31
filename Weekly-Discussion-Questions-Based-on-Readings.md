@@ -171,3 +171,4 @@ April 3
 
 
 April 10
+-Monique Robinson: After reading Chapter 1: Newsgames, I questioned the appropriateness of applying games in news and conceptualizing the game, Cutthroat Capitalism, as a source for news that embodied all elements of good storytelling. I understand the use of word-puzzles and interactive quizzes by news organizations. I think these games can be actively integrated into differing story genres. However, how can a more active, game-like element be used in traditional news? The only way I can imagine a more interactive story is through visuals and graphics; however, it does not engage the reader into the experience like a video game and especially not like Cutthroat Capitalism. 
