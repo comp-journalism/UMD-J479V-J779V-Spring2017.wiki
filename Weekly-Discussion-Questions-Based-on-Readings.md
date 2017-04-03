@@ -175,6 +175,8 @@ In the chapter "Computational Journalism and the Emergence of News Platforms", c
 
 Amanda Smith: You mention the creation of new platforms in order to expand media's success - primarily Buzzfeed. How can traditional organizations that do not place as much emphasis on computational journalism contribute in a cost and time-effective manner to this movement?
 
+In "Computational Journalism and the Emergence of News Platforms", it talked about the definition differences between CAR, DDJ, and CJ by reflecting their different coverage in story-telling aspect. Because of the computational thinking concept above, I'm wondering why we don't use this method to distinguish CAR, DDJ, and CJ? Basically, DDJ will be data thinking concept involved in the story while CJ should be computational thinking concept in stories.  --Xinyun Zhang 
+
 April 10
 -Monique Robinson: After reading Chapter 1: Newsgames, I questioned the appropriateness of applying games in news and conceptualizing the game, Cutthroat Capitalism, as a source for news that embodied all elements of good storytelling. I understand the use of word-puzzles and interactive quizzes by news organizations. I think these games can be actively integrated into differing story genres. However, how can a more active, game-like element be used in traditional news? The only way I can imagine a more interactive story is through visuals and graphics; however, it does not engage the reader into the experience like a video game and especially not like Cutthroat Capitalism.
 
