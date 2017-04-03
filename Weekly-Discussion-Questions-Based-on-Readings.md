@@ -173,6 +173,8 @@ April 3
 
 In the chapter "Computational Journalism and the Emergence of News Platforms", computational jouranlism is stated to be primed to create platforms and contribute reusable core technology  assets to news organizations looking for competetive advantage. I wonder if this development can be taken up by journalism giants such as Washington Post, NY Times in collaboration instead of competetion. I strongly feel , that this exercise will definitely help in creating the desired platforms which then can be made open source to create scope of further development. Collaborative entry of big giants will give a constructive push to the development of field of CJ-- Mayuresh Amdekar
 
+Amanda Smith: You mention the creation of new platforms in order to expand media's success - primarily Buzzfeed. How can traditional organizations that do not place as much emphasis on computational journalism contribute in a cost and time-effective manner to this movement?
+
 April 10
 -Monique Robinson: After reading Chapter 1: Newsgames, I questioned the appropriateness of applying games in news and conceptualizing the game, Cutthroat Capitalism, as a source for news that embodied all elements of good storytelling. I understand the use of word-puzzles and interactive quizzes by news organizations. I think these games can be actively integrated into differing story genres. However, how can a more active, game-like element be used in traditional news? The only way I can imagine a more interactive story is through visuals and graphics; however, it does not engage the reader into the experience like a video game and especially not like Cutthroat Capitalism.
 
